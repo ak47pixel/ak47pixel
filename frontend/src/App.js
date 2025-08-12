@@ -9,6 +9,9 @@ import Home from './pages/Home';
 import Games from './pages/Games';
 import Login from './pages/Login';
 import Register from './pages/Register';
+import Profile from './pages/Profile';
+import GameHistory from './pages/GameHistory';
+import Referrals from './pages/Referrals';
 
 function App() {
   return (
