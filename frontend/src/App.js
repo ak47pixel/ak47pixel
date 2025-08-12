@@ -25,6 +25,9 @@ function App() {
               <Route path="/games" element={<Games />} />
               <Route path="/login" element={<Login />} />
               <Route path="/register" element={<Register />} />
+              <Route path="/profile" element={<Profile />} />
+              <Route path="/history" element={<GameHistory />} />
+              <Route path="/referrals" element={<Referrals />} />
             </Routes>
             <Toaster />
           </BrowserRouter>
