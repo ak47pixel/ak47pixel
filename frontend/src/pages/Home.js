@@ -6,7 +6,7 @@ import GameCard from '../components/GameCard';
 import { Button } from '../components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
 import { Badge } from '../components/ui/badge';
-import { TrendingUp, Users, Trophy, Gift, Zap, Star } from 'lucide-react';
+import { TrendingUp, Users, Trophy, Gift, Zap, Star, Play } from 'lucide-react';
 
 const Home = () => {
   const { user } = useAuth();
